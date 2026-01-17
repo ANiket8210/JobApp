@@ -1,0 +1,111 @@
+/* Modern, clean, responsive UI for JobApp */
+body {
+    background: linear-gradient(135deg, #e0e7ef 0%, #f3f4f6 100%);
+    color: #222;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.navbar {
+    box-shadow: 0 2px 8px rgba(180, 210, 255, 0.06);
+    border-radius: 0 0 16px 16px;
+    background: #f3f4f6 !important;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #345678 !important;
+}
+
+.navbar-nav .nav-link {
+    font-size: 18px;
+    margin-right: 10px;
+    color: #345678 !important;
+    transition: color 0.2s;
+}
+.navbar-nav .nav-link:hover {
+    color: #6a8caf !important;
+}
+
+.container {
+    background: #f7f8fa;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(180, 210, 255, 0.08);
+    padding: 36px 24px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.card {
+    padding: 15px;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(180, 210, 255, 0.07);
+    border: none;
+    margin-bottom: 24px;
+    background: #e9edf2;
+}
+.card.bg-dark {
+    background: linear-gradient(135deg, #e0e7ef 0%, #cfd8e3 100%);
+    color: #222;
+}
+.card-title {
+    margin-block: .5em;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #345678;
+}
+.card-footer {
+    background: transparent;
+    border-top: none;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #6a8caf 60%, #345678 100%);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 28px;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(180, 210, 255, 0.08);
+    color: #fff;
+}
+.btn-primary:hover {
+    background: linear-gradient(90deg, #345678 60%, #6a8caf 100%);
+    box-shadow: 0 4px 16px rgba(106, 140, 175, 0.14);
+}
+
+.form-label {
+    font-weight: 500;
+    color: #345678;
+}
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #cfd8e3;
+    box-shadow: none;
+    transition: border 0.2s;
+    background: #f3f4f6;
+}
+.form-control:focus, .form-select:focus {
+    border-color: #6a8caf;
+    box-shadow: 0 0 0 2px rgba(106, 140, 175, 0.10);
+}
+
+ul {
+    padding-left: 1.2em;
+}
+li {
+    margin-bottom: 0.3em;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 16px 4px;
+        margin-top: 16px;
+        margin-bottom: 16px;
+    }
+    .card {
+        margin-bottom: 16px;
+    }
+}
